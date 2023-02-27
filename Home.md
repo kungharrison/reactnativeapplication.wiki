@@ -45,7 +45,7 @@ Displays an input field for user info and allows user to login to app. Runs basi
 ### Home Screen
 Displays a home screen with a list of all user login timestamps and # of times user has logged in.
 
-<img src="https://user-images.githubusercontent.com/53415491/221448118-7f8729fa-7220-4111-afc7-ecefbef72fa5.png" width="200">
+<img src="https://user-images.githubusercontent.com/53415491/221458959-42123bfa-ce7b-4a2d-9ad3-48dfa28283f7.png" width="200">
 
 ## Additional Docs
 Project uses additional libraries, documentation for which can be found below
